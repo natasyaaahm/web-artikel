@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+#root {
+  @apply min-h-screen flex flex-col bg-gray-100;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-primary {
+  @apply bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors disabled:opacity-50;
+}
+
+.btn-primary-2 {
+  @apply bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors disabled:opacity-50;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 text-gray-800 px-4 py-2 rounded-lg hover:bg-gray-200 transition-colors;
+}
+
+.btn-danger {
+  @apply bg-red-100 text-red-600 px-4 py-2 rounded-lg hover:bg-red-200 transition-colors;
+}
+
+/* Dropdown styles */
+.dropdown-menu {
+  @apply absolute right-0 mt-2 w-48 bg-white rounded-md shadow-lg z-10 border border-gray-200;
+}
+
+.dropdown-item {
+  @apply flex items-center px-4 py-2 text-sm text-gray-700 hover:bg-gray-100;
+}
